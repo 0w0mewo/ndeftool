@@ -10,3 +10,4 @@ htmlcov
 dist
 python-2
 python-3
+build/*
